@@ -1,0 +1,13 @@
+[DOCUMENT]
+TITLE: Hello UniRide
+
+[[SECTION]]
+TITLE: First requirements
+
+[REQUIREMENT]
+UID: REQ-002
+STATEMENT: >>>
+The system shall let a student book a seat.
+<<<
+
+[[/SECTION]]

@@ -1,0 +1,54 @@
+[DOCUMENT]
+TITLE: UniRide Case Study
+
+[REQUIREMENT]
+UID: UR-001
+STATEMENT: Students and staff use approximately 25 university buses on Peshawar routes. Seats are registered on paper, and fees are paid at the accounts counter. Passengers cannot know the bus location or seat availability. Some buses are overcrowded while others have empty seats. Parents also cannot confirm whether their children have boarded. The university lacks reliable transport demand information for planning its fleet.
+
+[REQUIREMENT]
+UID: UR-002
+STATEMENT: For students, staff and parents who need dependable daily transport, UniRide is a campus transport management system that lets users book seats, check fee status and follow bus status in one place. Unlike paper registers and counter payments, UniRide provides the transport office with live seat availability and demand information for every route.
+
+[REQUIREMENT]
+UID: UR-003
+STATEMENT: Reduce seat registration time from three working days to under one hour within one term.
+
+[REQUIREMENT]
+UID: UR-004
+STATEMENT: Reduce monthly fee disputes by at least 70% within two terms.
+
+[REQUIREMENT]
+UID: UR-005
+STATEMENT: Reduce overcrowded trips to under 5% within one term.
+
+[REQUIREMENT]
+UID: UR-006
+STATEMENT: In scope - Seat booking and cancellation.
+
+[REQUIREMENT]
+UID: UR-007
+STATEMENT: In scope - Fee payment status per student.
+
+[REQUIREMENT]
+UID: UR-008
+STATEMENT: In scope - Trip start and end reporting by drivers.
+
+[REQUIREMENT]
+UID: UR-009
+STATEMENT: In scope - Passenger list per bus for gate security.
+
+[REQUIREMENT]
+UID: UR-010
+STATEMENT: Out of scope - Route planning and optimisation.
+
+[REQUIREMENT]
+UID: UR-011
+STATEMENT: Out of scope - Vehicle maintenance management.
+
+[REQUIREMENT]
+UID: UR-012
+STATEMENT: Out of scope - Driver payroll.
+
+[REQUIREMENT]
+UID: UR-013
+STATEMENT: Out of scope - Building a payment gateway.
