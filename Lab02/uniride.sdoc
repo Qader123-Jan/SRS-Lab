@@ -11,15 +11,15 @@ STATEMENT: For students, staff and parents who need dependable daily transport, 
 
 [REQUIREMENT]
 UID: UR-003
-STATEMENT: Reduce seat registration time from three working days to under one hour within one term.
+STATEMENT: Measure: Staff time spent registering seats. Target: Reduce registration time from three working days to under one hour within one term.
 
 [REQUIREMENT]
 UID: UR-004
-STATEMENT: Reduce monthly fee disputes by at least 70% within two terms.
+STATEMENT: Measure: Number of monthly fee disputes. Target: Reduce fee disputes by at least 70% within two terms.
 
 [REQUIREMENT]
 UID: UR-005
-STATEMENT: Reduce overcrowded trips to under 5% within one term.
+STATEMENT: Measure: Percentage of overcrowded trips. Target: Reduce overcrowded trips to under 5% within one term.
 
 [REQUIREMENT]
 UID: UR-006
