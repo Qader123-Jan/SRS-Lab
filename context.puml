@@ -1,0 +1,38 @@
+@startuml
+left to right direction
+
+rectangle "UniRide" as S
+
+actor "Student / Staff" as A
+actor "Bus Driver" as D
+actor "Parent" as P
+actor "Transport In-charge" as T
+actor "Accounts Officer" as AC
+actor "Gate Security Staff" as G
+
+rectangle "SMS Gateway" as SMS
+rectangle "Bus GPS Device" as GPS
+
+A --> S : Booking requests
+S --> A : Seat availability and bus status
+
+D --> S : Trip start and end reports
+S --> D : Passenger list per trip
+
+P --> S : Boarding enquiries
+S --> P : Boarding and delay notices
+
+T --> S : Route and allotment information
+S --> T : Demand and trip reports
+
+AC --> S : Fee records
+S --> AC : Fee status and payment reports
+
+S --> G : Passenger list for gate security
+
+S --> SMS : Notification messages
+SMS --> S : Message delivery status
+
+GPS --> S : Bus location information
+
+@enduml

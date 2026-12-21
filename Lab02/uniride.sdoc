@@ -52,3 +52,31 @@ STATEMENT: Out of scope - Driver payroll.
 [REQUIREMENT]
 UID: UR-013
 STATEMENT: Out of scope - Building a payment gateway.
+
+[REQUIREMENT]
+UID: UR-014
+STATEMENT: In scope - Bus location tracking and delay notifications.
+
+[REQUIREMENT]
+UID: UR-015
+STATEMENT: In scope - Route and seat allotment management with transport demand reports.
+
+[REQUIREMENT]
+UID: UR-016
+STATEMENT: Assumption - Buses can provide their location information to the system.
+
+[REQUIREMENT]
+UID: UR-017
+STATEMENT: Assumption - The accounts department can supply a daily fee record file.
+
+[REQUIREMENT]
+UID: UR-018
+STATEMENT: Assumption - Most students can access the system using a basic phone or university kiosk.
+
+[REQUIREMENT]
+UID: UR-019
+STATEMENT: Constraint - Mobile data connectivity is intermittent and power cuts may occur.
+
+[REQUIREMENT]
+UID: UR-020
+STATEMENT: Constraint - The system must be hosted on one server within the university IT budget.

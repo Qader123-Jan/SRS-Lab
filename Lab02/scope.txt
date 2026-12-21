@@ -1,0 +1,28 @@
+UniRide — Project Scope
+
+1. In Scope
+
+1. Seat booking and cancellation.
+2. Fee payment status display for students.
+3. Trip start and end reporting by drivers.
+4. Bus location tracking and delay notifications.
+5. Passenger lists for gate security.
+6. Route and seat allotment management, including transport demand reports.
+
+2. Out of Scope
+
+1. Route planning and optimisation.
+2. Vehicle maintenance management.
+3. Driver payroll management.
+4. Building a payment gateway.
+
+3. Assumptions
+
+1. University buses can provide their location information to the system.
+2. The accounts department can supply a daily fee record file.
+3. Most students can access the system using a basic phone or university kiosk.
+
+4. Constraints
+
+1. Mobile data connectivity is intermittent, and power cuts may occur.
+2. The system must be hosted on one server within the university IT budget.
